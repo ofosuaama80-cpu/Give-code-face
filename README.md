@@ -20,4 +20,9 @@ https://grade-scout-trio.lovable.app
 | 5 | 100, 100, 100 | A, A, A. Average 100.0. Passed all three. | Same |
 
 ## Reflection
-(to be added)
+1. The app showed the same grade boundaries and the same invalid score message. The pass and fail results also appeared.
+2. No. I ran the same five inputs in Python and in the app, including 80, 79, 69 and -5, and every result matched.
+3. The AI added a "Please enter a number for every course" message for empty boxes, which my Python lacks. It was useful because it stopped the app breaking.
+4. Students could use it to check which of three courses they passed and see their average. Before sharing, I'd make my Python handle typed letters instead of crashing.
+
+
