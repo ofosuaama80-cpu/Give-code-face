@@ -1,8 +1,8 @@
 # Grade Checker
 
-Name: [Ama Ofosua Atakora Obuobisa]
-Cohort: [C]
-Brief: Grade checker
+- **Name:** Ama Ofosua Atakora Obuobisa
+- **Cohort:** C
+- **Brief:** Grade checker
 
 ## How to run main.py
 Open main.py in Thonny or Google Colab and click Run. Enter three scores from 0 to 100 when asked.
