@@ -30,12 +30,6 @@ else:
 
     # Calculate the average score
     average = (score1 + score2 + score3) / 3
-
-    # Check Course 1 grade
-     
- # Calculate the average score
-    average = (score1 + score2 + score3) / 3
-
     # Work out the letter grade for each course
     grade1 = get_grade(score1)
     grade2 = get_grade(score2)
