@@ -13,6 +13,7 @@ def get_grade(score):
 print("WELCOME TO THE GRADE CHECKER")
 print("----------------------------")
 
+
 # Ask the user to enter three course scores
 score1 = float(input("Enter your score for Course 1: "))
 score2 = float(input("Enter your score for Course 2: "))
@@ -42,7 +43,7 @@ else:
 
     # Display the results
     print("\n------ COURSE RESULTS ------")
-    print("\n------ COURSE RESULTS ------")
+    
 
     print("Course 1:", grade1)
     if score1 >= 50:
