@@ -1,3 +1,4 @@
+Step 0: Define a function get_grade that turns a score into A, B, C, D or F.
 Step 1: Ask the user for three scores.
 Step 2: If a score is below 0 or above 100, show "Invalid score" and stop.
 Step 3: Work out the average of the three scores.
