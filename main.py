@@ -1,6 +1,15 @@
 
-# GRADE CHECKER
-
+def get_grade(score):
+    if score >= 80:
+        return "A"
+    elif score >= 70:
+        return "B"
+    elif score >= 60:
+        return "C"
+    elif score >= 50:
+        return "D"
+    else:
+        return "F"
 print("WELCOME TO THE GRADE CHECKER")
 print("----------------------------")
 
@@ -22,42 +31,17 @@ else:
     average = (score1 + score2 + score3) / 3
 
     # Check Course 1 grade
-    if score1 >= 80:
-        grade1 = "A"
-    elif score1 >= 70:
-        grade1 = "B"
-    elif score1 >= 60:
-        grade1 = "C"
-    elif score1 >= 50:
-        grade1 = "D"
-    else:
-        grade1 = "F"
 
-    # Check Course 2 grade
-    if score2 >= 80:
-        grade2 = "A"
-    elif score2 >= 70:
-        grade2 = "B"
-    elif score2 >= 60:
-        grade2 = "C"
-    elif score2 >= 50:
-        grade2 = "D"
-    else:
-        grade2 = "F"
+ # Calculate the average score
+    average = (score1 + score2 + score3) / 3
 
-    # Check Course 3 grade
-    if score3 >= 80:
-        grade3 = "A"
-    elif score3 >= 70:
-        grade3 = "B"
-    elif score3 >= 60:
-        grade3 = "C"
-    elif score3 >= 50:
-        grade3 = "D"
-    else:
-        grade3 = "F"
+    # Work out the letter grade for each course
+    grade1 = get_grade(score1)
+    grade2 = get_grade(score2)
+    grade3 = get_grade(score3)
 
     # Display the results
+    print("\n------ COURSE RESULTS ------")
     print("\n------ COURSE RESULTS ------")
 
     print("Course 1:", grade1)
